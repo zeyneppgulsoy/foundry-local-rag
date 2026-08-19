@@ -1,0 +1,1 @@
+An embedding is a numerical representation of text, usually a list of hundreds of numbers. Sentences with similar meaning produce embeddings that are close to each other in this numerical space. This allows computers to measure how similar two pieces of text are, even if they use different words.

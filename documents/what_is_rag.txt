@@ -1,0 +1,1 @@
+RAG stands for Retrieval-Augmented Generation. It works in two steps: first, it retrieves relevant pieces of text from a document collection, then it generates an answer based on that retrieved text. This helps AI models answer questions using information they were not originally trained on.

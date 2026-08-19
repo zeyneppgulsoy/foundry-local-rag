@@ -1,0 +1,1 @@
+SQLite is a lightweight database that stores all its data in a single file, without requiring a separate server. It is built into Python, so no extra installation is needed. It is well suited for small, local applications.

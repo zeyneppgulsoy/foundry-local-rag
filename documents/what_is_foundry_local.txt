@@ -1,0 +1,1 @@
+Foundry Local is a tool made by Microsoft that lets you run AI models on your own computer, without an internet connection. It downloads and runs models locally using your device's hardware. This makes it useful for privacy-sensitive or offline applications.
