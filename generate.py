@@ -14,8 +14,11 @@ def answer_query(query, top_k=3):
     context = "\n\n".join(chunk_text for _, _, chunk_text in results)
 
     system_prompt = (
-        "Answer the user's question using only the context below. "
-        "If the answer is not in the context, say 'I don't know based on the provided documents.'\n\n"
+        "You are a strict assistant that only uses the context below. "
+        "You must never mention information that is not explicitly stated in the context, "
+        "even if you know it from elsewhere. "
+        "If the context does not contain the answer, reply only with: "
+        "'I don't know based on the provided documents.'\n\n"
         f"Context:\n{context}"
     )
 

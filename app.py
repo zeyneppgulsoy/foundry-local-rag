@@ -7,7 +7,7 @@ def main():
         if query.lower() == "exit":
             break
         answer = answer_query(query)
-        print(f"Assistant: {answer}")ex
+        print(f"Assistant: {answer}")
 
 if __name__ == "__main__":
     main()
